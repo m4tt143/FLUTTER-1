@@ -1,0 +1,1 @@
+ C:\\Users\\User\\Downloads\\TANCHINGCO_INTEGRATED\\.dart_tool\\flutter_build\\45f9c3b3e1737ed4c9715cd24a9445c0\\native_assets.json: 
